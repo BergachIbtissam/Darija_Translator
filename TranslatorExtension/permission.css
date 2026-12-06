@@ -1,0 +1,117 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #eaf3ff, #d6e8ff);
+}
+
+.container {
+    width: 420px;
+    padding: 40px 30px;
+    background: #ffffff;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 10px 35px rgba(30, 100, 180, 0.15);
+}
+
+/* Microphone Icon */
+
+.mic-icon {
+    width: 85px;
+    height: 85px;
+    margin: 0 auto 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #e8f1ff;
+    border-radius: 50%;
+    color: #2878df;
+    font-size: 35px;
+}
+
+/* Title */
+
+h2 {
+    color: #173c70;
+    margin-bottom: 15px;
+    font-size: 24px;
+}
+
+/* Description */
+
+.container p {
+    color: #64748b;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.container p strong {
+    color: #2878df;
+}
+
+/* Button */
+
+button {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #2878df, #1456b8);
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button i {
+    margin-right: 8px;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(40, 120, 223, 0.3);
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+/* Success and Error Messages */
+
+#message {
+    margin-top: 20px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+#message.success {
+    color: #16a34a;
+}
+
+#message.error {
+    color: #dc2626;
+}
+
+/* Footer */
+
+.footer {
+    margin-top: 25px;
+    font-size: 12px;
+    color: #94a3b8;
+}
+
+.footer i {
+    color: #2878df;
+    margin-right: 5px;
+}
